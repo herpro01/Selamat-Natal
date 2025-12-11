@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Natal & Tahun Baru 2025 2026 Jemaat Maranatha Nabire</title>
+<!-- Favicon -->
+<link rel="icon" type="logo.ico" href="favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&display=swap" rel="stylesheet">
+<style>
+  body{
+    margin:0;
+    font-family:Montserrat, sans-serif;
+    background:radial-gradient(circle at 50% 0%, #ffecd2 0%, #fcb69f 35%, #8a1435 100%);
+    color:rgb(255, 255, 255);
+    overflow-x:hidden;
+
+        /* === TAMBAHAN: latar belakang foto gereja + animasi zoom === */
+    background: url('foto4.jpg') no-repeat center center/cover;
+    animation: zoomBG 28s ease-in-out infinite alternate;
+  }
+
+  /* GOLD particles background */
+  #particles{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:1;
+  }
+
+  .container{
+    position:relative;
+    padding:140px 20px 100px;
+    text-align:center;
+    z-index:2;
+  }
+
+  h1{
+    font-size:3.2rem;
+    font-weight:900;
+    letter-spacing:1px;
+    margin-bottom:15px;
+    text-shadow:0 0 18px rgba(247, 96, 121, 0.75);
+    animation:fadeDown 1.6s ease-out forwards;
+    opacity:0;
+  }
+
+  .sub{
+    font-size:2rem;
+    font-weight:700;
+    background:linear-gradient(90deg,#052ace,#00aeb4,#0abe28);
+    -webkit-background-clip:text;
+    color:transparent;
+    text-shadow:0 0 18px rgba(255, 174, 0, 0.4);
+    animation:fadeDown 2.3s ease-out forwards;
+    opacity:0;
+  }
+
+  h3{
+    margin-top:25px;
+    font-weight:400;
+    font-size:1.4rem;
+    opacity:0;
+    animation:fadeUp 2.6s ease-out forwards;
+  }
+
+  @keyframes fadeDown{0%{opacity:0;transform:translateY(-35px);}100%{opacity:1;transform:translateY(0);} }
+  @keyframes fadeUp{0%{opacity:0;transform:translateY(35px);}100%{opacity:1;transform:translateY(0);} }
+
+  /* CHRISTMAS TREE */
+  .tree-wrap{
+    margin-top:60px;
+    display:flex;
+    justify-content:center;
+  }
+
+  .tree{
+    width:0;
+    height:0;
+    border-left:130px solid transparent;
+    border-right:130px solid transparent;
+    border-bottom:200px solid rgba(0,255,120,0.75);
+    position:relative;
+    filter:drop-shadow(0 0 22px rgba(0,255,150,0.7));
+    animation:pulse 3.5s infinite ease-in-out;
+  }
+
+  @keyframes pulse{0%,100%{filter:drop-shadow(0 0 18px rgba(0,255,150,0.7));}50%{filter:drop-shadow(0 0 30px rgba(0,255,150,1));}}
+
+  .tree::after{
+    content:"";
+    position:absolute;
+    left:-90px;
+    top:60px;
+    border-left:160px solid transparent;
+    border-right:160px solid transparent;
+    border-bottom:240px solid rgba(0,255,140,0.75);
+    filter:drop-shadow(0 0 22px rgba(0,255,150,0.7));
+  }
+
+  .tree::before{
+    content:"";
+    position:absolute;
+    left:-60px;
+    top:120px;
+    border-left:110px solid transparent;
+    border-right:110px solid transparent;
+    border-bottom:180px solid rgba(0,255,160,0.75);
+    filter:drop-shadow(0 0 20px rgba(0,255,150,0.7));
+  }
+
+  /* STAR */
+  .star{
+    position:absolute;
+    top:-60px;
+    left:-18px;
+    width:0;
+    height:0;
+    border-right:20px solid transparent;
+    border-bottom:14px solid gold;
+    border-left:20px solid transparent;
+    transform:rotate(35deg);
+    filter:drop-shadow(0 0 18px gold);
+    animation:twinkle 2s infinite ease-in-out;
+  }
+
+  .star:before{
+    border-bottom:20px solid gold;
+    border-left:6px solid transparent;
+    border-right:6px solid transparent;
+    position:absolute;
+    height:0;
+    width:0;
+    top:-12px;
+    left:-12px;
+    display:block;
+    content:"";
+    transform:rotate(-35deg);
+  }
+
+  @keyframes twinkle{
+    0%{filter:drop-shadow(0 0 12px gold);}
+    50%{filter:drop-shadow(0 0 28px gold);} 
+    100%{filter:drop-shadow(0 0 12px gold);} 
+  }
+
+  /* MESSAGE */
+  .message{
+    margin-top:60px;
+    font-size:1.2rem;
+    line-height:1.7;
+    max-width:720px;
+    margin-left:auto;
+    margin-right:auto;
+    opacity:0;
+    animation:fadeUp 3s ease forwards;
+  }
+
+  footer{
+    margin-top:60px;
+    font-size:1rem;
+    opacity:0.85;
+    letter-spacing:0.5px;
+    animation:fadeUp 3.5s ease forwards;
+  }
+
+.santa {
+            position: absolute;
+            top: 20%;
+            left: -200px;
+            font-size: 120px;
+            animation: flySanta 12s linear infinite;
+            filter: drop-shadow(0 0 10px rgba(255,0,0,0.8));
+        }
+
+        @keyframes flySanta {
+            0% { left: -200px; transform: translateY(0) rotate(0deg); }
+            25% { transform: translateY(-20px) rotate(5deg); }
+            50% { transform: translateY(10px) rotate(-5deg); }
+            100% { left: 110%; transform: translateY(0) rotate(0deg); }
+        }
+
+    </style>
+</head>
+<body>
+
+<!-- Background Music -->
+<audio id="bgmusic" autoplay loop>
+    <source src="natal.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    // Untuk memastikan autoplay tetap berjalan meski browser membatasi
+    document.addEventListener("DOMContentLoaded", function () {
+        const audio = document.getElementById("bgmusic");
+        setTimeout(() => {
+            audio.play().catch(() => {
+                console.log("Autoplay dicegah browser.");
+            });
+        }, 500);
+    });
+</script>
+
+<canvas id="particles"></canvas>
+
+<div class="container">
+  <h2>KAMI MENGUCAPKAN</h2>
+  <h1>🎄 Selamat Hari Natal 2025 🎄</h1>
+  <div class="sub">& Selamat Menyongsong Tahun Baru 1 Januari 2026</div>
+  <h3>Dari Kami Jemaat Gereja Kingmi Maranatha Nabire</h3>
+  <h3>Untuk Semua Saudara/i Umat Kristiani</h3>
+
+  <div class="tree-wrap">
+    <div class="tree">
+      <div class="star"></div>
+    </div>
+  </div>
+
+  <div class="message">
+    Kiranya kasih Kristus yang lahir ke dunia membawa damai, sukacita, 
+    dan pengharapan baru dalam setiap langkah kita. Menyongsong tahun baru 2026, 
+    biarlah berkat dan penyertaan Tuhan senantiasa melimpah bagi kami seluruh 
+    Jemaat Di Tanah Papua.
+  </div>
+
+  <footer>“Kemuliaan bagi Allah di tempat yang mahatinggi, dan damai sejahtera di bumi.”</footer>
+
+  <div style="margin-top:20px; font-size:0.9rem; opacity:0.7;"><b>by.kingmimaranathanabire</b></div>
+</div>
+
+<script>
+  // GOLD PARTICLES
+  const canvas = document.getElementById('particles');
+  const ctx = canvas.getContext('2d');
+  let w, h;
+  function resize(){
+    w = canvas.width = innerWidth;
+    h = canvas.height = innerHeight;
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  const particles = [];
+  for(let i=0;i<120;i++){
+    particles.push({
+      x:Math.random()*w,
+      y:Math.random()*h,
+      r:Math.random()*2 + 1,
+      vx:(Math.random()-0.5)*0.4,
+      vy:(Math.random()-0.5)*0.8,
+      alpha:Math.random()*0.8 + 0.2
+    });
+  }
+
+  function drawParticles(){
+    ctx.clearRect(0,0,w,h);
+    for(const p of particles){
+      ctx.beginPath();
+      ctx.fillStyle = `rgba(255,220,140,${p.alpha})`;
+      ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+      ctx.fill();
+      p.x += p.vx;
+      p.y += p.vy;
+      if(p.x<0) p.x=w;
+      if(p.x>w) p.x=0;
+      if(p.y<0) p.y=h;
+      if(p.y>h) p.y=0;
+    }
+    requestAnimationFrame(drawParticles);
+  }
+  drawParticles();
+  
+</script>
+
+    <!-- Santa Claus Animation -->
+    <div class="santa">
+        🎅
+    </div>
+        <div class="santa">
+        <img src="2026.png" width="150" height="150" alt="">
+    </div>
+</body>
+</html>
